@@ -44,11 +44,11 @@ Customer complaints are recorded across multiple Excel files, making it difficul
 
 ### Complaint Overview & Team Performance
 
-![QuickCare Dashboard Overview](QuickCare_Dashboard_1.png)
+![QuickCare Dashboard Overview](QuickCare_Dashboard_1.png.png)
 
 ### Customer Satisfaction, Trends & Priority Analysis
 
-![QuickCare Dashboard Analysis](QuickCare_Dashboard_2.png)
+![QuickCare Dashboard Analysis](QuickCare_Dashboard_2.png.png)
 
 ## Key Business Findings
 
