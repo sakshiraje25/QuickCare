@@ -40,6 +40,16 @@ Customer complaints are recorded across multiple Excel files, making it difficul
 | Unresolved Complaints | 243 |
 | Average Resolution Time | 4.03 days |
 
+## Dashboard Preview
+
+### Complaint Overview & Team Performance
+
+![QuickCare Dashboard Overview](QuickCare_Dashboard_1.png)
+
+### Customer Satisfaction, Trends & Priority Analysis
+
+![QuickCare Dashboard Analysis](QuickCare_Dashboard_2.png)
+
 ## Key Business Findings
 
 - 40.5% of complaints remained unresolved.
